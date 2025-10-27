@@ -1,0 +1,37 @@
+@charset "utf-8";
+
+@import url('reset.css');
+
+.list{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.list .item{
+    width: 30%;
+    margin: 20px;
+}
+.list .item button{
+    height: 60px;
+    border: 1px solid #cecece;
+    background-color: rgb(241, 241, 241);
+    border-radius: 30px;
+    padding: 0 28px;
+    margin-bottom: 20px;
+}
+.list .item button:hover{
+    background-color: #c0edff;
+}
+.list .item .image{
+    /* height: 500px; */
+    padding-bottom: 100%; /* .image의 부모인 .item의 높이를 강제로 아래쪽으로 내려주겠다. */
+    position: relative; /* 꼭 작성하기 */
+}
+.list .item .image img{
+    width: 100%;
+    height: 100%; /* height는 퍼센트가 안먹힘 */
+    object-fit: cover;
+    position: absolute; /* 꼭 작성하기 */
+    top: 0; /* 꼭 작성하기 */
+    left: 0; /* 꼭 작성하기 */
+}

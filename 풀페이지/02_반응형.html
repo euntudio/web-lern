@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>반응형</title>
+    <link rel="stylesheet" href="lib/fullpage.css">
+    <link rel="stylesheet" href="css/02.css">
+    <script src="lib/fullpage.js"></script>
+    <script>
+        window.onload = () => {
+            var myFullpage = new fullpage('#fullpage', {
+                anchors: ['firstPage', 'secondPage', '3rdPage'],
+                sectionsColor: ['#C63D0F', '#1BBC9B', '#7E8F7C'],
+                navigation: true,
+                navigationPosition: 'right',
+                navigationTooltips: ['First page', 'Second page', 'Third and last page'],
+                responsiveWidth: 640,
+                afterResponsive: function (isResponsive) {
+
+                }
+
+            });
+        };//script end
+    </script>
+
+
+</head>
+
+<body>
+    <div id="fullpage">
+        <div class="section fp-auto-height-responsive" id="section0">
+            <div class="intro">
+                <h1>Section 1</h1>
+                <p>
+                    Use the `navigationTooltips` option to use a text for each of the bullets in the navigation element.
+                </p>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Impedit, placeat veritatis? Consectetur
+                    dolor atque ad praesentium excepturi, ducimus maxime aperiam natus architecto sequi aliquam illum,
+                    deleniti illo nulla quaerat voluptatem.</p>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Impedit, placeat veritatis? Consectetur
+                    dolor atque ad praesentium excepturi, ducimus maxime aperiam natus architecto sequi aliquam illum,
+                    deleniti illo nulla quaerat voluptatem.</p>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Impedit, placeat veritatis? Consectetur
+                    dolor atque ad praesentium excepturi, ducimus maxime aperiam natus architecto sequi aliquam illum,
+                    deleniti illo nulla quaerat voluptatem.</p>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Impedit, placeat veritatis? Consectetur
+                    dolor atque ad praesentium excepturi, ducimus maxime aperiam natus architecto sequi aliquam illum,
+                    deleniti illo nulla quaerat voluptatem.</p>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Impedit, placeat veritatis? Consectetur
+                    dolor atque ad praesentium excepturi, ducimus maxime aperiam natus architecto sequi aliquam illum,
+                    deleniti illo nulla quaerat voluptatem.</p>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Impedit, placeat veritatis? Consectetur
+                    dolor atque ad praesentium excepturi, ducimus maxime aperiam natus architecto sequi aliquam illum,
+                    deleniti illo nulla quaerat voluptatem.</p>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Impedit, placeat veritatis? Consectetur
+                    dolor atque ad praesentium excepturi, ducimus maxime aperiam natus architecto sequi aliquam illum,
+                    deleniti illo nulla quaerat voluptatem.</p>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Impedit, placeat veritatis? Consectetur
+                    dolor atque ad praesentium excepturi, ducimus maxime aperiam natus architecto sequi aliquam illum,
+                    deleniti illo nulla quaerat voluptatem.</p>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Impedit, placeat veritatis? Consectetur
+                    dolor atque ad praesentium excepturi, ducimus maxime aperiam natus architecto sequi aliquam illum,
+                    deleniti illo nulla quaerat voluptatem.</p>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Impedit, placeat veritatis? Consectetur
+                    dolor atque ad praesentium excepturi, ducimus maxime aperiam natus architecto sequi aliquam illum,
+                    deleniti illo nulla quaerat voluptatem.</p>
+            </div>
+        </div><!-- .section -->
+        <div class="section" id="section1">
+            <h1>Section 2</h1>
+        </div><!-- .section -->
+        <div class="section" id="section2">
+            <h1>Section 3</h1>
+        </div><!-- .section -->
+    </div><!-- #fullpage end -->
+</body>
+
+</html>

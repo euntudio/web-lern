@@ -1,0 +1,25 @@
+@charset "utf-8";
+
+:root{
+    --fontSize-heading1: 56px;
+    --fontSize-md: 18px;
+    --fontSize-sm: 15px;
+    --fontSize-xs: 13px;
+
+    --color-text: #000;                          
+    --color-point: #ea002c;
+    --color-border: #d9d9d9;
+
+    --margin-b-lg: 40px; /* 마진 아래 값 */
+    --margin-b-md: 20px;
+
+}
+
+@media screen and (max-width: 767px) {
+    :root{
+        --fontSize-heading1: 32px;
+        --margin-b-lg: 20px;
+        --margin-b-md: 16px;
+    }
+    
+}

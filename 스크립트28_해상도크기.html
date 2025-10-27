@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>해상도크기</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="css/스크립트28.css">
+
+    <script src="lib/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        $(function () {
+            //화면의 크기가 960px 미만일 때 스와이퍼슬라이드 구현
+            //$(window).width() : 화면크기
+
+            if ($(window).width() < 960) { //크기 줄였다가 늘렸다해도 변화없음, 새로고침해서 확인 (디바이스 자동감지)
+                var swiper = new Swiper(".mySwiper", {
+                    slidesPerView: 3,
+                    spaceBetween: 30,
+                    pagination: {
+                        el: ".swiper-pagination",
+                        clickable: true,
+                    },
+                });
+            }
+
+        });//script end
+    </script>
+</head>
+
+<body>
+    <section class="section">
+        <h2>슬라이드</h2>
+        <!-- Swiper -->
+        <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <img src="img/이미지-2.jpg" alt="">
+                    <strong>슬라이드 1</strong>
+                </div><!-- .swiper-slide end -->
+
+                <div class="swiper-slide">
+                    <img src="img/이미지-3.jpg" alt="">
+                    <strong>슬라이드 2</strong>
+                </div><!-- .swiper-slide end -->
+
+                <div class="swiper-slide">
+                    <img src="img/이미지-4.jpg" alt="">
+                    <strong>슬라이드 3</strong>
+                </div><!-- .swiper-slide end -->
+
+                <div class="swiper-slide">
+                    <img src="img/이미지-5.jpg" alt="">
+                    <strong>슬라이드 4</strong>
+                </div><!-- .swiper-slide end -->
+
+                <div class="swiper-slide">
+                    <img src="img/이미지-2.jpg" alt="">
+                    <strong>슬라이드 5</strong>
+                </div><!-- .swiper-slide end -->
+
+                <div class="swiper-slide">
+                    <img src="img/이미지-3.jpg" alt="">
+                    <strong>슬라이드 6</strong>
+                </div><!-- .swiper-slide end -->
+
+            </div><!-- .swiper-wrapper end -->
+            <div class="swiper-pagination"></div>
+        </div><!-- .mySwiper end -->
+    </section><!-- .section end -->
+</body>
+
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>이미지+텍스트값가져오기 연습</title>
+    <link rel="stylesheet" href="css/스크립트15-1.css">
+    <script>
+        window.onload = () => {
+            let itemDetailTitle = document.querySelector('.item_detail .title');
+            let itemDetailText = document.querySelector('.item_detail .text');
+            let itemDetailImage = document.querySelector('.item_detail img');
+
+            let item = document.querySelectorAll('.item');
+            let itemTitle = document.querySelectorAll('.item .title');
+            let itemText = document.querySelectorAll('.item .text');
+            let itemImage = document.querySelectorAll('.item img');
+
+            for(let i = 0; i < item.length; i++){
+                item[i].addEventListener('mouseenter', () => {
+                    itemDetailTitle.innerHTML = itemTitle[i].innerHTML;
+                    itemDetailText.innerHTML = itemText[i].innerHTML;
+                    itemDetailImage.src = itemImage[i].src;
+                });
+            }
+        };//script end
+    </script>
+</head>
+<body>
+    <section class="section">
+        <div class="inner">
+            <div class="item_detail">
+                <h2 class="title">아이템 1</h2>
+                <img src="img/이미지-1.jpg" alt="">
+                <p class="text">
+                    Lorem ipsum dolor sit amet consectetur, adipisicing elit. Molestiae iste excepturi dicta iusto labore maxime corporis omnis ipsa. Inventore vitae earum facilis provident corrupti dolores repellendus ad aliquam, autem ipsam!
+                </p><!-- .text end -->
+            </div><!-- .item_detail end -->
+
+            <div class="list">
+                <div class="item">
+                    <h2 class="title">아이템 1</h2>
+                    <img src="img/이미지-1.jpg" alt="">
+                    <p class="text">
+                    Lorem ipsum dolor sit amet consectetur, adipisicing elit. Molestiae iste excepturi dicta iusto labore maxime corporis omnis ipsa. Inventore vitae earum facilis provident corrupti dolores repellendus ad aliquam, autem ipsam!
+                </p><!-- .text end -->
+                </div><!-- .item end -->
+                <div class="item">
+                    <h2 class="title">아이템 2</h2>
+                    <img src="img/이미지-3.jpg" alt="">
+                    <p class="text">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium nam qui deleniti quasi ut aliquid eaque inventore tenetur voluptatem! Numquam facilis voluptate hic alias tenetur, autem dolorum suscipit porro tempore?
+                </p><!-- .text end -->
+                </div><!-- .item end -->
+                <div class="item">
+                    <h2 class="title">아이템 3</h2>
+                    <img src="img/이미지-4.jpg" alt="">
+                    <p class="text">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga rem, tempora perspiciatis dolore vero, nemo molestiae earum veniam sequi, ratione assumenda error hic deleniti. Ex harum nisi illum dolorem enim.
+                </p><!-- .text end -->
+                </div><!-- .item end -->
+                <div class="item">
+                    <h2 class="title">아이템 4</h2>
+                    <img src="img/이미지-5.jpg" alt="">
+                    <p class="text">
+                    Lorem ipsum dolor, sit amet consectetur adipisicing elit. Soluta possimus nulla rerum dolorem voluptate iste! Quam a ipsa facilis optio, maxime iure, eligendi voluptatem earum vero cumque cupiditate dicta? Quos.
+                </p><!-- .text end -->
+                </div><!-- .item end -->
+            </div><!-- .list end -->
+        </div><!-- .inner end -->
+    </section><!-- .section end -->
+</body>
+</html>

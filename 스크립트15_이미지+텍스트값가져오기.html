@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>이미지+텍스트값가져오기</title>
+    <link rel="stylesheet" href="css/스크립트15.css">
+    <script>
+        window.onload = () => {
+            let itemDetailImage = document.querySelector('.item_detail img')
+            let itemDetailTitle = document.querySelector('.item_detail .title');
+            let itemDetailText = document.querySelector('.item_detail .text');
+
+            let item = document.querySelectorAll('.item');
+            let itemImage = document.querySelectorAll('.item img')
+            let itemTitle = document.querySelectorAll('.item .title');
+            let itemText = document.querySelectorAll('.item .text');
+
+            for(let i = 0; i < item.length; i++){
+                //아이템 클릭했을 때 실행
+                //itemDetailTitle.innerHTML = innerTitle[i].innerHTML
+                item[i].addEventListener('click', () => {
+                    itemDetailTitle.innerHTML = itemTitle[i].innerHTML;
+                    //itemDetailTitle.innerHTML = '🎀'; 글자를 넣을 때는 '' 따옴표 필요.
+
+                    //아이템 텍스트 값도 디테일 영역에서 바뀌도록 작성
+                    itemDetailText.innerHTML = itemText[i].innerHTML;
+
+                    //아이템 이미지와 디테일 영역 안의 이미지 연결하기
+                    itemDetailImage.src = itemImage[i].src;
+                });
+            };//item click
+        };//script end
+    </script>
+</head>
+
+<body>
+    <section class="section">
+        <div class="inner">
+            <div class="item_detail">
+                <img src="img/이미지-1.jpg" alt="">
+                <h2 class="title">아이템 1</h2>
+                <p class="text">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex vitae laudantium excepturi sequi placeat
+                    magni soluta suscipit esse, cupiditate earum cumque fuga porro nam in reiciendis alias consequuntur
+                    molestiae atque.
+                </p><!-- .text end -->
+            </div><!-- .item_detail end -->
+
+            <div class="list">
+                <div class="item">
+                    <h2 class="title">아이템 1</h2>
+                    <img src="img/이미지-1.jpg" alt="">
+                    <p class="text">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex vitae laudantium excepturi sequi
+                        placeat magni soluta suscipit esse, cupiditate earum cumque fuga porro nam in reiciendis alias
+                        consequuntur molestiae atque.
+                    </p><!-- .text end -->
+                </div><!-- .item end -->
+
+                <div class="item">
+                    <h2 class="title">아이템 2</h2>
+                    <img src="img/이미지-2.jpg" alt="">
+                    <p class="text">
+                        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Harum sequi nihil fuga delectus
+                        exercitationem hic. Itaque voluptate doloribus libero debitis ut possimus veritatis minima
+                        obcaecati quod cupiditate. Optio, suscipit molestiae.
+                    </p><!-- .text end -->
+                </div><!-- .item end -->
+
+                <div class="item">
+                    <h2 class="title">아이템 3</h2>
+                    <img src="img/이미지-3.jpg" alt="">
+                    <p class="text">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quidem eum eveniet quod, maxime,
+                        dolores expedita culpa reprehenderit a temporibus, ab hic molestiae ipsum aperiam consequuntur
+                        vitae voluptas repellendus. Fugit, pariatur?
+                    </p><!-- .text end -->
+                </div><!-- .item end -->
+            </div><!-- .list end -->
+        </div><!-- .inner end -->
+    </section><!-- .section end -->
+</body>
+
+</html>

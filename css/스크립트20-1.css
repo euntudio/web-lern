@@ -1,0 +1,61 @@
+@charset "utf-8";
+
+@import url('reset.css');
+
+.header{
+    height: 100px;
+    background-color: rgb(100, 198, 237);
+    position: relative;
+    color: #333;
+}
+.header .inner{
+    height: 100%;
+    max-width: 1280px;
+    width: calc(100% - 40px);
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.header .inner .logo{}
+.header .inner .logo a{}
+.header .inner .nav{}
+.header .inner .nav .gnb{
+    display: flex;
+}
+.header .inner .nav .gnb li{
+    position: relative;
+}
+.header .inner .nav .gnb li .depth-01{
+    display: block;
+    line-height: 100px;
+    padding: 0 30px;
+}
+.header .inner .nav .gnb li .depth-02{
+    width: 100%;
+    position: absolute;
+    top: 100px;
+    left: 0;
+    text-align: center;
+    background-color: rgba(0, 195, 255, 0.507);
+    border: 1px solid #000;
+    display: none;
+
+}
+.header .inner .nav .gnb li .depth-02 li{}
+.header .inner .nav .gnb li .depth-02 li a{
+    display: block;
+    padding: 20px 10px;
+}
+
+.header .bg{
+    width: 100%;
+    height: 400px;
+    background-color: rgb(217, 251, 255);
+    display: none;
+}
+.header .bg span{
+    position: absolute;
+    top: 0;
+    left: -999999px;
+}

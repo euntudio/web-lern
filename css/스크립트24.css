@@ -1,0 +1,62 @@
+@charset "utf-8";
+
+@import url('reset.css');
+
+*{
+    cursor: none; /* 모든 선택자에서 기본 커서 숨겨주기 */
+}
+.cursor{
+    width: 30px;
+    height: 30px;
+    background-color: rgb(22, 22, 22);
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.cursor::before{
+    content: '🎀';
+    font-size: 15px;
+}
+.cursor.scale::before{
+    content: '🎀';
+    font-size: 30px;
+    transition: 0.5s linear;
+}
+.cursor.scale{
+    width: 80px;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.5s linear;
+    mix-blend-mode: difference; /* css blend mode */
+
+}
+.header{
+    height: 100px;
+    background-color: beige;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.item{
+    width: 400px;
+    margin: 100px auto;
+}
+.item a img{
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+.item a p{
+    font-size: 20px;
+    line-height: 1.5;
+    text-align: center;
+    margin-top: 8px;
+}

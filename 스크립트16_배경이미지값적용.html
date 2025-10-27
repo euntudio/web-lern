@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>배경이미지 값 적용</title>
+    <link rel="stylesheet" href="css/스크립트16.css">
+    <script>
+        window.onload = () => {
+
+            let section = document.querySelector('.section');
+            let item = section.querySelectorAll('.item');
+            let itemImage = section.querySelectorAll('.item_image');
+
+            //for문으로 시작
+            //item에게 마우스 올렸을 때 (mouseenter)
+            //section에게 스타일 적용 backgroundImage의 값을 적용
+            //'url(파일명.확장자명)';
+
+            for(let i = 0; i < item.length; i++) {
+                item[i].addEventListener('mouseenter', () => {
+                    //itemImage[i].src
+                    console.log(itemImage[i].src)
+                    section.style.backgroundImage = 'url(' + itemImage[i].src + ')'
+                    //section.style.backgroundImage = 'url("img/이미지-1.jpg")'; //고정값 이미지 작성
+                });
+            };
+
+        };//script end
+    </script>
+</head>
+
+<body>
+    <section class="section">
+        <div class="inner">
+            <h3>section title</h3>
+            <div class="list">
+                <div class="item">
+                    <img src="img/이미지-1.jpg" alt="" class="item_image">
+                    <div class="text">
+                        <h2>item 1</h2>
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae quibusdam repellendus
+                            vero ipsum sit neque nesciunt esse eum quaerat doloribus sunt, iusto dignissimos quod
+                            praesentium illum officia vitae! Doloremque, reprehenderit.
+                        </p>
+                    </div><!-- .text end -->
+                </div><!-- .item end -->
+                <div class="item">
+                    <img src="img/이미지-2.jpg" alt="" class="item_image">
+                    <div class="text">
+                        <h2>item 2</h2>
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum, quidem necessitatibus
+                            excepturi nobis asperiores exercitationem praesentium corrupti dicta velit dolore dolor
+                            voluptates neque eum nam similique maxime sit laborum soluta!
+                        </p>
+                    </div><!-- .text end -->
+                </div><!-- .item end -->
+                <div class="item">
+                    <img src="img/이미지-3.jpg" alt="" class="item_image">
+                    <div class="text">
+                        <h2>item 3</h2>
+                        <p>
+                            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Tempora autem facilis soluta eos
+                            vitae accusantium molestias nam cum exercitationem repudiandae quasi magnam perspiciatis,
+                            voluptatibus voluptatem asperiores tenetur recusandae dolore eius!
+                        </p>
+                    </div><!-- .text end -->
+                </div><!-- .item end -->
+                <div class="item">
+                    <img src="img/이미지-4.jpg" alt="" class="item_image">
+                    <div class="text">
+                        <h2>item 4</h2>
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ipsam dignissimos doloribus iste
+                            similique magni labore adipisci, sapiente repellat reprehenderit, sint vero harum optio.
+                            Itaque atque blanditiis alias, dolore eligendi vitae!
+                        </p>
+                    </div><!-- .text end -->
+                </div><!-- .item end -->
+            </div><!-- .list end -->
+        </div><!-- .inner end -->
+    </section><!-- .section end -->
+</body>
+
+</html>

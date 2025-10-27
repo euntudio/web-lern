@@ -1,0 +1,40 @@
+@charset "utf-8";
+
+@import url('reset.css');
+
+.cursor{
+    width: 70px;
+    height: 70px;
+    position: absolute;
+    left: 0;
+    top: 0;
+    transform: translate(-50%, -50%); /* 커서 위치 잡아주기 */
+    pointer-events: none; /* 자체 이벤트는 숨겨주기 */
+}
+.cursor .in{
+    width: 100%;
+    height: 100%;
+    background-color: rgb(246, 255, 165);
+    color: rgb(63, 63, 63);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: scale(0); /* 커서 숨기기 */
+    transition: 0.5s;
+}
+.cursor.active .in{
+    transform: scale(1);
+}
+.cursor .in span{}
+
+.header{
+    height: 100px;
+    background-color: rgb(246, 255, 165);
+}
+img{
+    width: 500px;
+    margin: 100px auto;
+    display: block;
+    cursor: none; /* 기본 커서 숨기기 */
+}

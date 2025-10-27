@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>반응형이미지교체</title>
+</head>
+<body>
+    <section class="main_visual">
+        <picture>
+            <source srcset="img/이미지-3.jpg" media="(max-width: 600px)"> <!-- 순서 중요, 소스 태그가 먼저 위치해야 함 -->
+            <img src="img/이미지-2.jpg" alt="">
+        </picture>
+
+        <div class="video"> <!-- display:none;, dispaly:block; 으로 제어해준다. -->
+            <video src="" class="pc"></video>
+            <video src="" class="mobile"></video>
+        </div><!-- .video end -->
+    </section><!-- .main_visual end -->
+</body>
+</html>

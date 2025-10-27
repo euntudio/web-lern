@@ -1,0 +1,58 @@
+@charset "utf-8";
+
+@import url('css/reset.css');
+
+.section {
+    max-width: 1280px;
+    width: calc(100% - 40px);
+    margin: 100px auto;
+
+    h2 {
+        font-size: 50px;
+        margin-bottom: 40px;
+    }
+
+    .list {
+        display: flex;
+        justify-content: space-between;
+
+        .item {
+            width: 32%;
+
+            &:first-child {
+                background-color: rgb(197, 255, 255);
+            }
+
+            .item--image {
+                height: 400px;
+
+                .item--img {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                }
+            }
+        }
+
+        /* @media screen and (max-width: 640px){ 
+            flex-wrap: wrap;
+            gap: 30px;
+            .item{
+                width: 100%;
+            }
+
+        }*/ /* 640 */
+
+    }/* .list */
+
+    @media screen and (max-width: 640px) {
+        .list {
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .item {
+            width: 100%;
+        }
+    }/* 640 */
+}/* .section */

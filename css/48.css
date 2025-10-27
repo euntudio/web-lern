@@ -1,0 +1,32 @@
+@charset "utf-8";
+
+@import url('reset.css');
+
+.menu{
+    max-width: 640px;
+    margin: 0 auto;
+    border: 1px solid #333;
+    padding: 0 20px;
+}
+.menu ul{
+    display: flex;
+    gap: 16px;
+    margin: 20px 0;
+    overflow-x: auto; /* 자식요소 숨김처리 스크롤바 생긴다. */
+}
+.menu ul::-webkit-scrollbar{
+    display: none; /* 스크롤바 숨기기 */
+}
+.menu ul li{
+    height: 40px;
+    background-color: rgb(255, 185, 228);
+    padding: 0 30px;
+    border-radius: 20px;
+    line-height: 40px;
+}
+.menu .image{
+    width: 100%;
+}
+.menu .image img{
+    width: 100%;
+}

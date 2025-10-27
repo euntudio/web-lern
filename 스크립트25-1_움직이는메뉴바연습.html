@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>움직이는메뉴바연습</title>
+    <link rel="stylesheet" href="css/스크립트25-1.css">
+    <script src="lib/jquery-3.7.1.min.js"></script>
+    <script>
+        $(function(){
+
+            let menuWidth = $('.menu ul li:first').outerWidth();
+            $('.menu .menu_bar').width(menuWidth);
+
+            $('.menu ul li').on('mouseenter', function(){
+                let moveLeft = $(this).position().left;
+                let moveWidth = $(this).outerWidth();
+
+                $('.menu .menu_bar').stop().animate({
+                    'left' : moveLeft, //쉼표 중요
+                    'width' : moveWidth
+                });
+                
+
+            });
+
+        });//script end
+    </script>
+</head>
+
+<body>
+    <div class="menu">
+        <ul>
+            <li>국내</li>
+            <li>해외여행</li>
+            <li>예약</li>
+            <li>스케줄</li>
+            <li>지도</li>
+        </ul>
+
+        <div class="menu_bar">
+            <span>메뉴바</span>
+        </div><!-- .menu_bar end -->
+    </div><!-- .menu end -->
+</body>
+
+</html>
